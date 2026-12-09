@@ -6,27 +6,22 @@
       font-size: 0.80rem;
     }
 
-    div.project-bibtex.hidden {
-      background: transparent !important;
-      border: none !important;
-      transition: none !important;
-
-      &.open {
-        border: 1px dashed var(--global-text-color) !important;
-        border-radius: 4px;
-      }
+    div.bibtex.hidden {
+      border: dashed 1px var(--global-bg-color);
+      background: transparent;
 
       pre {
-        background: transparent !important;
+        background: transparent;
         color: var(--global-text-color);
         font-size: 0.80rem;
         margin: 0;
-        padding: 0.5rem;
         border: none;
         box-shadow: none;
-        overflow-x: auto;
-        transition: none !important;
       }
+    }
+
+    div.bibtex.hidden.open {
+      border-color: var(--global-text-color);
     }
   }
 }
