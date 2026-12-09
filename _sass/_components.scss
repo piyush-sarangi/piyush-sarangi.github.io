@@ -55,8 +55,11 @@ ul.task-list input[type="checkbox"] {
 
 // Profile
 
+// Profile
+
 .profile {
-  width: 100%;
+  width: 30%;
+  max-width: 200px;
 
   .more-info {
     margin-bottom: 5px;
@@ -72,15 +75,17 @@ ul.task-list input[type="checkbox"] {
 
 .profile.float-right {
   margin-left: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .profile.float-left {
   margin-right: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 @media (min-width: 576px) {
   .profile {
-    width: 30%;
+    width: 25%;
 
     .address {
       p {
