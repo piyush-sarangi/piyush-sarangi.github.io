@@ -1,94 +1,118 @@
----
----
-<div class="row project-entry">
+/*******************************************************************************
+ * Project bibliography styles
+ ******************************************************************************/
 
-  <div class="col-3 col-sm-2 abbr">
-    {% if entry.abbr %}
-      <abbr class="badge rounded w-100">
-        {{ entry.abbr }}
-      </abbr>
-    {% endif %}
-  </div>
+.publications.project-list {
+  ol.bibliography {
+    li {
+      margin-bottom: 2rem;
 
-  <div id="{{ entry.key }}" class="col-9 col-sm-10">
+      // Project labels and thumbnails
+      .abbr {
+        abbr {
+          box-shadow: none;
+          font-size: 0.75rem;
+          font-weight: 500;
+          padding: 0.4rem;
+          white-space: normal;
+        }
 
-    <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+        .preview {
+          width: 100%;
+          height: auto;
+          margin-top: 0.25rem;
+          border-radius: 4px;
+          box-shadow: none;
+        }
+      }
 
-    <!-- Authors -->
-    <div class="author">
-      {%- for author in entry.author_array -%}
+      // Project title
+      .title {
+        font-size: 1rem;
+        font-weight: 600;
+      }
 
-        {%- unless forloop.first -%}
-          {%- if forloop.last %} and {% else %}, {% endif -%}
-        {%- endunless -%}
+      // Additional project information
+      .periodical {
+        font-size: 0.9rem;
+      }
 
-        {% assign author_is_self = false %}
-        {% if site.scholar.last_name contains author.last %}
-          {% if site.scholar.first_name contains author.first %}
-            {% assign author_is_self = true %}
-          {% endif %}
-        {% endif %}
+      // Resource buttons
+      .links.project-links {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0;
+        margin-top: 0.65rem;
+        margin-bottom: 0.5rem;
 
-        {%- if author_is_self -%}
-          <em>{{ author.first }} {{ author.last }}</em>
-        {%- else -%}
-          {{ author.first }} {{ author.last }}
-        {%- endif -%}
+        a.btn {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 0.8rem;
+          font-weight: 400;
+          text-transform: none;
+          text-decoration: none;
+          color: var(--global-text-color);
+          background: var(--global-card-bg-color);
+          border: 1px solid var(--global-divider-color);
+          border-radius: 0;
+          padding: 0.35rem 0.75rem;
+          margin: 0;
+          box-shadow: none;
+          cursor: pointer;
+          transition: color 0.15s ease,
+                      background-color 0.15s ease;
 
-      {%- endfor -%}
-    </div>
+          &:first-child {
+            border-radius: 4px 0 0 4px;
+          }
 
-    <!-- Project information -->
-    {% if entry.additional_info %}
-      <div class="periodical">
-        {{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}
-      </div>
-    {% endif %}
+          &:last-child {
+            border-radius: 0 4px 4px 0;
+          }
 
-    <!-- Resources -->
-    <!-- Resources -->
-<div class="links project-links">
+          &:only-child {
+            border-radius: 4px;
+          }
 
-  {% if entry.abstract %}
-    <a class="abstract btn btn-sm z-depth-0"
-       role="button" tabindex="0"
-       onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
-      Abstract
-    </a>
-  {% endif %}
+          &:not(:first-child) {
+            margin-left: -1px;
+          }
 
-  {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
+          &:hover {
+            color: var(--global-theme-color);
+            background: var(--global-bg-color);
+            border-color: var(--global-theme-color);
+            text-decoration: none;
+            z-index: 1;
+          }
 
-  {% for resource in resources %}
-    {% assign parts = resource | split: ":" %}
-    {% assign field = parts[0] %}
-    {% assign label = parts[1] %}
-    {% assign url = entry[field] %}
+          &:focus-visible {
+            outline: 2px solid var(--global-theme-color);
+            outline-offset: 2px;
+            z-index: 2;
+          }
+        }
+      }
+    }
+  }
+}
 
-    {% if url and url != empty %}
+// Mobile layout
+@media (max-width: 575.98px) {
+  .publications.project-list {
+    ol.bibliography li {
+      .links.project-links {
+        gap: 0.3rem;
 
-      {% unless url contains '://' %}
-        {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' %}
-          {% assign url = url | prepend: '/assets/pdf/' | relative_url %}
-        {% endif %}
-      {% endunless %}
-
-      <a href="{{ url }}" class="btn btn-sm z-depth-0">
-        {{ label }}
-      </a>
-
-    {% endif %}
-  {% endfor %}
-
-</div>
-
-    <!-- Expandable abstract -->
-    {% if entry.abstract %}
-      <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
-      </div>
-    {% endif %}
-
-  </div>
-</div>
+        a.btn {
+          border-radius: 4px;
+          margin-left: 0;
+          padding: 0.3rem 0.6rem;
+        }
+      }
+    }
+  }
+}
