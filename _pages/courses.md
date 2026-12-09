@@ -7,6 +7,8 @@ nav: true
 nav_order: 4
 ---
 
+{% include bib_search.liquid %}
+
 <div class="publications coursework-list">
 
   {% assign year_groups = site.data.courses | group_by: "year" | sort: "name" | reverse %}
