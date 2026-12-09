@@ -1,0 +1,117 @@
+---
+---
+<div class="row project-entry">
+
+  <div class="col-3 col-sm-2 abbr">
+    {% if entry.abbr %}
+      <abbr class="badge rounded w-100">
+        {{ entry.abbr }}
+      </abbr>
+    {% endif %}
+  </div>
+
+  <div id="{{ entry.key }}" class="col-9 col-sm-10">
+
+    <!-- Title -->
+    <div class="title">{{ entry.title }}</div>
+
+    <!-- Authors -->
+    <div class="author">
+      {%- for author in entry.author_array -%}
+
+        {%- unless forloop.first -%}
+          {%- if forloop.last %} and {% else %}, {% endif -%}
+        {%- endunless -%}
+
+        {% assign author_is_self = false %}
+        {% if site.scholar.last_name contains author.last %}
+          {% if site.scholar.first_name contains author.first %}
+            {% assign author_is_self = true %}
+          {% endif %}
+        {% endif %}
+
+        {%- if author_is_self -%}
+          <em>{{ author.first }} {{ author.last }}</em>
+        {%- else -%}
+          {{ author.first }} {{ author.last }}
+        {%- endif -%}
+
+      {%- endfor -%}
+    </div>
+
+    <!-- Project information -->
+    {% if entry.additional_info %}
+      <div class="periodical">
+        {{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}
+      </div>
+    {% endif %}
+
+    <!-- Resources -->
+    <div class="links project-links">
+
+      {% if entry.abstract %}
+        <a class="abstract btn btn-sm z-depth-0"
+           role="button" tabindex="0"
+           title="Abstract" aria-label="Abstract"
+           onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+          <i class="fa-solid fa-align-left"></i>
+        </a>
+      {% endif %}
+
+      {% if entry.pdf %}
+        <a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
+           title="Report" aria-label="Report">
+          <i class="fa-solid fa-file-pdf"></i>
+        </a>
+      {% endif %}
+
+      {% if entry.slides %}
+        <a href="{% if entry.slides contains '://' %}{{ entry.slides }}{% else %}{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
+           title="Slides" aria-label="Slides">
+          <i class="fa-solid fa-person-chalkboard"></i>
+        </a>
+      {% endif %}
+
+      {% if entry.code %}
+        <a href="{{ entry.code }}"
+           title="Code" aria-label="Code">
+          {% if entry.code contains 'github.com' %}
+            <i class="fa-brands fa-github"></i>
+          {% else %}
+            <i class="fa-solid fa-code"></i>
+          {% endif %}
+        </a>
+      {% endif %}
+
+      {% if entry.dataset %}
+        <a href="{{ entry.dataset }}"
+           title="Dataset" aria-label="Dataset">
+          <i class="fa-solid fa-database"></i>
+        </a>
+      {% endif %}
+
+      {% if entry.poster %}
+        <a href="{% if entry.poster contains '://' %}{{ entry.poster }}{% else %}{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
+           title="Poster" aria-label="Poster">
+          <i class="fa-solid fa-image"></i>
+        </a>
+      {% endif %}
+
+      {% if entry.website %}
+        <a href="{{ entry.website }}"
+           title="Website" aria-label="Website">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      {% endif %}
+
+    </div>
+
+    <!-- Expandable abstract -->
+    {% if entry.abstract %}
+      <div class="abstract hidden">
+        <p>{{ entry.abstract }}</p>
+      </div>
+    {% endif %}
+
+  </div>
+</div>
