@@ -1,0 +1,28 @@
+- title: Stochastic Processes and Applications
+  category: Maths
+  year: 2026
+  subtitle: MA20208 (Autumn)
+  additional_info: Prof. Aniket Biswas
+
+- title: Algorithms-I
+  category: CS
+  year: 2026
+  subtitle: CS21203 (Autumn)
+
+- title: Computational Neuroscience
+  category: AI
+  year: 2026
+  subtitle: EC60007 (Autumn)
+  resources:
+    - label: Notes
+      url: /assets/pdf/example_pdf.pdf
+
+- title: Introduction to Computational Linguistics
+  category: Linguistics
+  year: 2026
+  additional_info: NYI Winter Intensive (Online)
+
+- title: Probability and Statistics
+  category: Maths
+  year: 2025
+  subtitle: MA20205
