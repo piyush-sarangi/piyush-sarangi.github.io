@@ -47,64 +47,41 @@
     {% endif %}
 
     <!-- Resources -->
-    <div class="links project-links">
+    <!-- Resources -->
+<div class="links project-links">
 
-      {% if entry.abstract %}
-        <a class="abstract btn btn-sm z-depth-0"
-           role="button" tabindex="0"
-           title="Abstract" aria-label="Abstract"
-           onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
-          <i class="fa-solid fa-align-left"></i>
-        </a>
-      {% endif %}
+  {% if entry.abstract %}
+    <a class="abstract btn btn-sm z-depth-0"
+       role="button" tabindex="0"
+       onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+      Abstract
+    </a>
+  {% endif %}
 
-      {% if entry.pdf %}
-        <a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
-           title="Report" aria-label="Report">
-          <i class="fa-solid fa-file-pdf"></i>
-        </a>
-      {% endif %}
+  {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
 
-      {% if entry.slides %}
-        <a href="{% if entry.slides contains '://' %}{{ entry.slides }}{% else %}{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
-           title="Slides" aria-label="Slides">
-          <i class="fa-solid fa-person-chalkboard"></i>
-        </a>
-      {% endif %}
+  {% for resource in resources %}
+    {% assign parts = resource | split: ":" %}
+    {% assign field = parts[0] %}
+    {% assign label = parts[1] %}
+    {% assign url = entry[field] %}
 
-      {% if entry.code %}
-        <a href="{{ entry.code }}"
-           title="Code" aria-label="Code">
-          {% if entry.code contains 'github.com' %}
-            <i class="fa-brands fa-github"></i>
-          {% else %}
-            <i class="fa-solid fa-code"></i>
-          {% endif %}
-        </a>
-      {% endif %}
+    {% if url and url != empty %}
 
-      {% if entry.dataset %}
-        <a href="{{ entry.dataset }}"
-           title="Dataset" aria-label="Dataset">
-          <i class="fa-solid fa-database"></i>
-        </a>
-      {% endif %}
+      {% unless url contains '://' %}
+        {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' %}
+          {% assign url = url | prepend: '/assets/pdf/' | relative_url %}
+        {% endif %}
+      {% endunless %}
 
-      {% if entry.poster %}
-        <a href="{% if entry.poster contains '://' %}{{ entry.poster }}{% else %}{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}{% endif %}"
-           title="Poster" aria-label="Poster">
-          <i class="fa-solid fa-image"></i>
-        </a>
-      {% endif %}
+      <a href="{{ url }}" class="btn btn-sm z-depth-0">
+        {{ label }}
+      </a>
 
-      {% if entry.website %}
-        <a href="{{ entry.website }}"
-           title="Website" aria-label="Website">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      {% endif %}
+    {% endif %}
+  {% endfor %}
 
-    </div>
+</div>
 
     <!-- Expandable abstract -->
     {% if entry.abstract %}
