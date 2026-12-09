@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: '<span style="font-size: 1.3rem;">ପୀୟୂଷ ଷଡ଼ଙ୍ଗୀ &nbsp; /pijus sɔɽɔŋgi/</span>'
+subtitle: '<span style="font-size: 1.3rem;">ପୀୟୂଷ ଷଡ଼ଙ୍ଗୀ &nbsp; <span style="font-weight: 400;">/pijus sɔɽɔŋgi/</span></span>'
 
 profile:
   align: right
