@@ -2,7 +2,22 @@
   ol.bibliography li {
     .links.project-links a.btn {
       text-transform: none !important;
-      font-size: 0.80rem;
+      font-size: 0.85rem;
+    }
+
+    div.bibtex.hidden {
+      background: transparent;
+      border: 1px dashed var(--global-text-color);
+      border-radius: 4px;
+
+      pre {
+        background: transparent;
+        color: var(--global-text-color);
+        font-size: 0.85rem;
+        margin: 0;
+        padding: 0.5rem;
+        border: none;
+      }
     }
   }
 }
