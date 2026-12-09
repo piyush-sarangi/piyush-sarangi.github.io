@@ -7,7 +7,7 @@ nav: true
 nav_order: 4
 ---
 
-<div class="publications course-list">
+<div class="publications coursework-list">
 
   {% assign year_groups = site.data.courses | group_by: "year" | sort: "name" | reverse %}
 
