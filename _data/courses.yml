@@ -1,28 +1,194 @@
-- title: Stochastic Processes and Applications
+- title: Stochastic processes and applications
   category: Maths
   year: 2026
   subtitle: MA20208 (Autumn)
-  additional_info: Prof. Aniket Biswas
+  resources:
+    - label: Project
+      url: "#"
 
-- title: Algorithms-I
+- title: Probability and Random Processes for Signals and Systems
+  category: Maths
+  year: 2026
+  subtitle: EE60039 (Autumn)
+
+- title: Foundation of Large Language Models
+  category: CS
+  year: 2026
+  subtitle: AI60213 (Autumn)
+  resources:
+    - label: Project
+      url: "#"
+
+- title: Algorithms - 1
   category: CS
   year: 2026
   subtitle: CS21203 (Autumn)
 
 - title: Computational Neuroscience
-  category: AI
+  category: EE
   year: 2026
   subtitle: EC60007 (Autumn)
   resources:
     - label: Notes
-      url: /assets/pdf/example_pdf.pdf
+      url: "#"
 
-- title: Introduction to Computational Linguistics
+- title: Linear Algebra for AI and ML
+  category: Maths
+  year: 2026
+  subtitle: AI61003 (Autumn)
+  resources:
+    - label: Review
+      url: "#"
+
+- title: "Artificial Intelligence: Foundations and applications"
+  category: CS
+  year: 2026
+  subtitle: AI61005 (Autumn)
+  resources:
+    - label: Review
+      url: "#"
+
+- title: Introduction to Sanskrit Computational Linguistics
   category: Linguistics
   year: 2026
-  additional_info: NYI Winter Intensive (Online)
+  additional_info: '<a href="https://sanskrit-summer-school.github.io/">First Summer School on Sanskrit Computational Linguistics</a>'
+  resources:
+    - label: Presentation
+      url: "#"
+
+- title: Algebra and its Applications
+  category: Maths
+  year: 2026
+  subtitle: NISER
+  additional_info: '<a href="https://niser.ac.in/~anamay/sopc/">Summer Outreach programme in Computing</a>'
+  resources:
+    - label: Notes
+      url: "#"
+
+- title: Deep Learning
+  category: CS
+  year: 2026
+  subtitle: CS60010 (Spring)
+  resources:
+    - label: Review
+      url: "#"
+
+- title: Artificial Intelligence for Cyber Physical Systems
+  category: CS
+  year: 2026
+  subtitle: AI61006 (Spring)
+  resources:
+    - label: Project
+      url: "#"
+
+- title: Linguistic Typology through Indian languages
+  category: Linguistics
+  year: 2026
+  subtitle: HS61204 (Spring)
+  resources:
+    - label: Review
+      url: "#"
+    - label: Project
+      url: "#"
+    - label: Glossing
+      url: "#"
+
+- title: Control and Electronic System Design
+  category: EE
+  year: 2026
+  subtitle: EE49001 (Spring)
+  resources:
+    - label: Lab reports
+      url: "#"
+
+- title: Computer Architecture and Operating System
+  category: CS
+  year: 2026
+  subtitle: CS31702 (Spring)
+
+- title: Introduction to Formal Semantics
+  category: Linguistics
+  year: 2026
+  subtitle: '<a href="https://nyispb.org/pastnyi/vnyi11/VNYILing/">Theoretical Linguistics, V-NYI #11</a>'
+  additional_info: The NYI Global Institute of Cultural, Cognitive, and Linguistic Studies
+
+- title: Foundations of Mathematical and Computational Linguistics
+  category: Linguistics
+  year: 2026
+  subtitle: '<a href="https://nyispb.org/pastnyi/vnyi11/VNYILing/">Theoretical Linguistics, V-NYI #11</a>'
+  additional_info: The NYI Global Institute of Cultural, Cognitive, and Linguistic Studies
+
+- title: Machine Learning
+  category: CS
+  year: 2025
+  subtitle: CS60050 (Autumn)
+  resources:
+    - label: Review
+      url: "#"
+
+- title: Control and Instrumentation Laboratory
+  category: EE
+  year: 2025
+  subtitle: EE39009 (Autumn)
+  resources:
+    - label: Lab reports
+      url: "#"
+
+- title: Control Systems Engineering
+  category: EE
+  year: 2025
+  subtitle: EE31009 (Autumn)
+  resources:
+    - label: Notes
+      url: "#"
+
+- title: Paninian Grammar from a Computational perspective
+  category: Linguistics
+  year: 2025
+  subtitle: KS20203 (Spring)
+  resources:
+    - label: Review
+      url: "#"
+
+- title: Digital Electronic Circuits
+  category: EE
+  year: 2025
+  subtitle: EE21208 (Spring)
+
+- title: Introduction to Language and Linguistics
+  category: Linguistics
+  year: 2024
+  subtitle: HS31076 (Autumn)
+
+- title: Signals and Systems
+  category: EE
+  year: 2024
+  subtitle: EE21201 (Autumn)
+  resources:
+    - label: Review
+      url: "#"
 
 - title: Probability and Statistics
   category: Maths
-  year: 2025
-  subtitle: MA20205
+  year: 2024
+  subtitle: MA20205 (Autumn)
+
+- title: Programming and Data Structures Laboratory
+  category: CS
+  year: 2024
+  subtitle: CS19003 (Spring)
+
+- title: Programming and Data Structures
+  category: CS
+  year: 2024
+  subtitle: CS10003 (Spring)
+
+- title: Linear Algebra, Numerical and Complex Analysis
+  category: Maths
+  year: 2024
+  subtitle: MA11004 (Spring)
+
+- title: Advanced Calculus
+  category: Maths
+  year: 2023
+  subtitle: MA11003 (Autumn)
