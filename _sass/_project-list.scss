@@ -1,13 +1,15 @@
 .publications.project-list {
   ol.bibliography li {
+
     .links.project-links a.btn {
       text-transform: none !important;
       font-size: 0.80rem;
     }
 
-    div.bibtex.hidden {
+    div.project-bibtex.hidden {
       background: transparent !important;
       border: none !important;
+      transition: none !important;
 
       &.open {
         border: 1px dashed var(--global-text-color) !important;
@@ -21,6 +23,9 @@
         margin: 0;
         padding: 0.5rem;
         border: none;
+        box-shadow: none;
+        overflow-x: auto;
+        transition: none !important;
       }
     }
   }
