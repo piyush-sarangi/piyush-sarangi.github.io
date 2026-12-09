@@ -74,7 +74,6 @@
     <!-- Resource buttons -->
     <div class="links project-links">
 
-      <!-- Abstract button -->
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0"
            role="button"
@@ -84,7 +83,6 @@
         </a>
       {% endif %}
 
-      <!-- Dynamic resource buttons -->
       {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
 
       {% for resource in resources %}
@@ -129,9 +127,9 @@
     {% endif %}
 
     <!-- Expandable BibTeX -->
-<div class="bibtex hidden">
-  <pre>{{ entry.bibtex | escape }}</pre>
-</div>
+    <div class="bibtex hidden project-bibtex">
+      <pre>{{ entry.bibtex | escape }}</pre>
+    </div>
 
   </div>
 
