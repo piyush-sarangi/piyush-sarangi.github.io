@@ -1,20 +1,8 @@
-.publications.course-list {
-  display: block;
-
-  h2.bibliography {
-    display: block;
-    width: 100%;
-  }
-
-  ol.bibliography {
-    display: block;
-    width: 100%;
-
-    li {
-      .links.course-links a.btn {
-        text-transform: none !important;
-        font-size: 0.80rem;
-      }
+.publications.coursework-list {
+  ol.bibliography li {
+    .links.course-links a.btn {
+      text-transform: none !important;
+      font-size: 0.80rem;
     }
   }
 }
