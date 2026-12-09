@@ -129,11 +129,9 @@
     {% endif %}
 
     <!-- Expandable BibTeX -->
-    <div class="bibtex hidden">
-      {% highlight bibtex %}
-{{ entry.bibtex }}
-      {% endhighlight %}
-    </div>
+<div class="bibtex hidden">
+  <pre>{{ entry.bibtex | escape }}</pre>
+</div>
 
   </div>
 
