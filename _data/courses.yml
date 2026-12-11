@@ -159,6 +159,9 @@
   category: Linguistics
   year: 2024
   subtitle: HS31076 (Autumn)
+  resources:
+    - label: Project
+      url: "/projects/#sarangi2024code"
 
 - title: Signals and Systems
   category: EE
