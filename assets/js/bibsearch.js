@@ -51,9 +51,12 @@ document.addEventListener("DOMContentLoaded", function () {
   };
 
   const updateInputField = () => {
-    const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
-    document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
+    const hashValue = decodeURIComponent(window.location.hash.substring(1));
+    const target = document.getElementById(hashValue);
+    const searchTerm = target?.querySelector(".title")?.textContent.trim() || hashValue;
+
+    document.getElementById("bibsearch").value = searchTerm;
+    filterItems(searchTerm.toLowerCase());
   };
 
   // Sensitive search. Only start searching if there's been no input for 300 ms
