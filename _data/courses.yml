@@ -38,15 +38,12 @@
   subtitle: AI61003 (Autumn)
   resources:
     - label: Review
-      url: "#"
+      url: "https://drive.google.com/file/d/1KxgWuqGLUc1bZ5w76PI16ptcmE7twDRY/view?usp=drive_link"
 
 - title: "Artificial Intelligence: Foundations and applications"
   category: CS
   year: 2026
   subtitle: AI61005 (Autumn)
-  resources:
-    - label: Review
-      url: "#"
 
 - title: Introduction to Sanskrit Computational Linguistics
   category: Linguistics
@@ -62,8 +59,6 @@
   subtitle: NISER
   additional_info: '<a href="https://niser.ac.in/~anamay/sopc/">Summer Outreach programme in Computing</a>'
   resources:
-    - label: Notes
-      url: "#"
 
 - title: Deep Learning
   category: CS
@@ -121,7 +116,7 @@
   subtitle: CS60050 (Autumn)
   resources:
     - label: Review
-      url: "#"
+      url: "https://drive.google.com/drive/u/0/folders/18nBj6iFTRb-pgEabdIwbcecYSHY0wdNp"
 
 - title: Control and Instrumentation Laboratory
   category: EE
@@ -145,7 +140,7 @@
   subtitle: KS20203 (Spring)
   resources:
     - label: Review
-      url: "#"
+      url: "https://drive.google.com/drive/u/0/folders/1ukh7f-qaPw79vOTxJ22lbekBLLvPTgXd"
 
 - title: Digital Electronic Circuits
   category: EE
