@@ -91,7 +91,7 @@
   subtitle: EE49001 (Spring)
   resources:
     - label: Lab reports
-      url: "#"
+      url: "https://github.com/piyush-sarangi/lab-reports/blob/main/EE49001.pdf"
 
 - title: Computer Architecture and Operating System
   category: CS
