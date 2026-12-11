@@ -124,7 +124,7 @@
   subtitle: EE39009 (Autumn)
   resources:
     - label: Lab reports
-      url: "#"
+      url: "https://github.com/piyush-sarangi/lab-reports/blob/main/EE39009.pdf"
 
 - title: Control Systems Engineering
   category: EE
