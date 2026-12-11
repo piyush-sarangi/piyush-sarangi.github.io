@@ -124,13 +124,6 @@ ninja.data = [{
           window.open("mailto:%70%69%79%75%73%68%73%61%72%61%6E%67%69%32%30%31%33@%6B%67%70%69%61%6E.%69%69%74%6B%67%70.%61%63.%69%6E", "_blank");
         },
       },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/piyush-sarangi", "_blank");
-        },
-      },{
         id: 'social-instagram',
         title: 'Instagram',
         section: 'Socials',
