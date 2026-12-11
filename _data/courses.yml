@@ -28,9 +28,9 @@
   category: EE
   year: 2026
   subtitle: EC60007 (Autumn)
-  resources:
-    - label: Notes
-      url: "#"
+  # resources:
+  #   - label: Notes
+  #     url: "#"
 
 - title: Linear Algebra for AI and ML
   category: Maths
@@ -82,8 +82,8 @@
       url: "https://drive.google.com/drive/u/0/folders/1-sAA2qUYxURjYb1ENbtO9Hujua0Dm3NS"
     - label: Project
       url: "/projects/#sarangi2026toto"
-    - label: Glossing
-      url: "#"
+    # - label: Glossing
+    #   url: "#"
 
 - title: Control and Electronic System Design
   category: EE
@@ -130,9 +130,9 @@
   category: EE
   year: 2025
   subtitle: EE31009 (Autumn)
-  resources:
-    - label: Notes
-      url: "#"
+  # resources:
+  #   - label: Notes
+  #     url: "#"
 
 - title: Paninian Grammar from a Computational perspective
   category: Linguistics
