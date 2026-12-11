@@ -95,7 +95,7 @@
         {% if url and url != empty %}
 
           {% unless url contains '://' %}
-            {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' %}
+            {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' or field == 'github' or field == 'code' or field = 'data' %}
               {% assign url = url | prepend: '/assets/pdf/' | relative_url %}
             {% endif %}
           {% endunless %}
