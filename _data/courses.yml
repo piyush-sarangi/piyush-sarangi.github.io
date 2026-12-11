@@ -17,7 +17,7 @@
   subtitle: AI60213 (Autumn)
   resources:
     - label: Project
-      url: "/project/#sarangi2026dravidian"
+      url: "/projects/#sarangi2026dravidian"
 
 - title: Algorithms - 1
   category: CS
@@ -54,7 +54,7 @@
   additional_info: '<a href="https://sanskrit-summer-school.github.io/">First Summer School on Sanskrit Computational Linguistics</a>'
   resources:
     - label: Presentation
-      url: "#"
+      url: "/projects/#sarangi2026gatha"
 
 - title: Algebra and its Applications
   category: Maths
@@ -89,7 +89,7 @@
     - label: Review
       url: "https://drive.google.com/drive/u/0/folders/1-sAA2qUYxURjYb1ENbtO9Hujua0Dm3NS"
     - label: Project
-      url: "#"
+      url: "/projects/#sarangi2026toto"
     - label: Glossing
       url: "#"
 
