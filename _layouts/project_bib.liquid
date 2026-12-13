@@ -83,7 +83,7 @@
         </a>
       {% endif %}
 
-      {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
+      {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,selected_references:Selected References,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
 
       {% for resource in resources %}
 
@@ -95,7 +95,7 @@
         {% if url and url != empty %}
 
           {% unless url contains '://' %}
-            {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' or field == 'github' or field == 'code' or field = 'data' %}
+            {% if field == 'pdf' or field == 'slides' or field == 'poster' or field == 'report' or field == 'selected_references' %}
               {% assign url = url | prepend: '/assets/pdf/' | relative_url %}
             {% endif %}
           {% endunless %}
