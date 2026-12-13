@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Some cool stuffs!
+description: Some cool stuff!
 nav: true
 nav_order: 3
 ---
