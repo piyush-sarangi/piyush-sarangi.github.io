@@ -83,8 +83,7 @@
         </a>
       {% endif %}
 
-      {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,selected_references:Selected References,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report" | split: "," %}
-
+      {% assign resources = "pdf:PDF,slides:Slides,code:Code,dataset:Dataset,poster:Poster,selected_references:Selected References,website:Website,video:Video,demo:Demo,notebook:Notebook,report:Report,feedback:Feedback" | split: "," %}
       {% for resource in resources %}
 
         {% assign parts = resource | split: ":" %}
